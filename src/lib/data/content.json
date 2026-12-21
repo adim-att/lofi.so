@@ -737,6 +737,13 @@
                         "icon": "https://www.koru.do/icon.png",
                         "description": "Local-first desktop workspace for notes, docs and files. Open source (MPL-2.0), no account required, Windows and macOS."
                     },
+					{
+					    "title": "Adim Starting Point",
+					    "author": "Adim",
+					    "url": "https://asp.adim.cc",
+					    "icon": "https://asp.adim.cc/assets/logo.svg",
+					    "description": "Local-first to-do board for Linux. Data stays in a local folder; phone sync goes through a folder you already sync (Nextcloud, Syncthing) as one encrypted file, with no relay server and no telemetry. Proprietary, paid after a 30-day free trial, Linux only."
+					},
                     {
                         "title": "AFFiNE",
                         "author": "Toeverything & contributors",
